@@ -1,0 +1,9 @@
+# Liquify
+
+**id** `liquify` · **key** `Y`
+
+Interactive liquify brush: **Push**, **Swirl**, **Pinch**, **Bulge**.
+
+For a full-image liquify filter, see [[Distort|Distort]] effects.
+
+Parent: [[Tools]]
